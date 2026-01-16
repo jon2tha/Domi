@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "146720093436",
+    "project_id": "domicilios-c00e3",
+    "storage_bucket": "domicilios-c00e3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:146720093436:android:b91fd1f430a7582f639379",
+        "android_client_info": {
+          "package_name": "com.example.domicilios"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPzB59ywbDM7oeZKheO7ZRCJrb3Fqwf00"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
